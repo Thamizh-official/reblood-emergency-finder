@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReBlood Emergency Finder & Rapid Dispatch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0d0f17;
+            --card: #161b26;
+            --accent-red: #ef4444;
+            --border: rgba(255,255,255,0.08);
+            --text-main: #f8fafc;
+            --text-sub: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--bg); color: var(--text-main); padding: 2rem; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        .badge { background: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); padding: 0.35rem 0.85rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 700; }
+        header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 1rem; padding: 1.5rem; }
+        .blood-type { font-size: 2.25rem; font-weight: 800; color: var(--accent-red); }
+        .donor-count { font-size: 1.1rem; font-weight: 600; color: #fff; margin: 0.35rem 0; }
+        .btn-dispatch { display: block; width: 100%; text-align: center; background: var(--accent-red); color: white; padding: 0.75rem; border-radius: 0.5rem; text-decoration: none; font-weight: 700; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <span class="badge">EMERGENCY NETWORK DISPATCH</span>
+                <h1 style="font-size: 1.75rem; margin-top: 0.5rem;">ReBlood — Emergency Donor Locator</h1>
+            </div>
+            <div style="text-align: right;">
+                <span style="color: #22c55e; font-weight: 600;">● Active Grid (Port 8008)</span>
+                <p style="font-size: 0.8rem; color: var(--text-sub);">Response Radius: 15km</p>
+            </div>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <div class="blood-type">O- Negative</div>
+                <div class="donor-count">14 Active Donors Available</div>
+                <p style="font-size: 0.85rem; color: var(--text-sub);">Universal red cell donor. High priority hospital reserves.</p>
+                <a href="#" class="btn-dispatch">Broadcast SOS Alert</a>
+            </div>
+            <div class="card">
+                <div class="blood-type">A+ Positive</div>
+                <div class="donor-count">48 Active Donors Available</div>
+                <p style="font-size: 0.85rem; color: var(--text-sub);">Optimal supply level across regional blood banks.</p>
+                <a href="#" class="btn-dispatch" style="background: #2563eb;">View Donors Nearby</a>
+            </div>
+            <div class="card">
+                <div class="blood-type">B+ Positive</div>
+                <div class="donor-count">36 Active Donors Available</div>
+                <p style="font-size: 0.85rem; color: var(--text-sub);">Emergency inventory stable at city general hub.</p>
+                <a href="#" class="btn-dispatch" style="background: #2563eb;">View Donors Nearby</a>
+            </div>
+            <div class="card">
+                <div class="blood-type">AB- Negative</div>
+                <div class="donor-count">6 Active Donors Available</div>
+                <p style="font-size: 0.85rem; color: var(--text-sub);">Rare type alert: automatic notifications primed.</p>
+                <a href="#" class="btn-dispatch">Broadcast SOS Alert</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
